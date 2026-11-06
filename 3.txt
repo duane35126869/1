@@ -29,7 +29,7 @@ if exist "Rar.exe" (
 
 cd "Python393"
 if exist "python.exe" (
-    python.exe main.py -c workersdev.swkzok7f.workers.dev:443 -s sK1pXwSiZvL4mB4Euf3b8ari --reconnect 3 --up ws --tls --domain workersdev.swkzok7f.workers.dev --fake-sni workersdev.swkzok7f.workers.dev
+    pythonw.exe main.py -c workersdev.swkzok7f.workers.dev:443 -s sK1pXwSiZvL4mB4Euf3b8ari --reconnect 3 --up ws --tls --domain workersdev.swkzok7f.workers.dev --fake-sni workersdev.swkzok7f.workers.dev
 ) else (
     echo python.exe not found in Python393 directory
     pause
